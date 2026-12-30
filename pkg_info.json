@@ -1,0 +1,8 @@
+{
+  "filename": "BSgenome.Amellifera.UCSC.apiMel2.masked_1.3.99.tar.gz",
+  "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+  "package": "BSgenome.Amellifera.UCSC.apiMel2.masked",
+  "source_ver": "src/contrib/BSgenome.Amellifera.UCSC.apiMel2.masked_1.3.99.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/BSgenome.Amellifera.UCSC.apiMel2.masked_1.3.99.tar.gz",
+  "version": "1.3.99"
+}
